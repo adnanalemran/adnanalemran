@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-labelledby="t">
+  <title id="t">Thanks for visiting - open to collaborations and new opportunities</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0f1b33"/></linearGradient>
+    <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f6feb" stop-opacity=".40"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".40"/></linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff" stop-opacity=".22"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".22"/></linearGradient>
+    <clipPath id="card"><rect width="1000" height="200" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif}
+    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    .t1{animation:rise .9s .1s both ease-out} .t2{animation:rise .9s .35s both ease-out}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="200" fill="url(#bg)"/>
+    <path d="M0 128 Q125 96 250 128 T500 128 T750 128 T1000 128 T1250 128 T1500 128 V200 H0 Z" fill="url(#w2)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="16s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 146 Q125 118 250 146 T500 146 T750 146 T1000 146 T1250 146 T1500 146 V200 H0 Z" fill="url(#w1)">
+      <animateTransform attributeName="transform" type="translate" from="-500 0" to="0 0" dur="11s" repeatCount="indefinite"/>
+    </path>
+    <g text-anchor="middle">
+      <text class="t1 sans" x="500" y="78" font-size="34" font-weight="600" fill="#e6edf3">Thanks for visiting</text>
+      <text class="t2 sans" x="500" y="106" font-size="19" fill="#8b949e">Open to collaborations and new opportunities.</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="999" height="199" rx="15.5" fill="none" stroke="#30363d"/>
+</svg>
