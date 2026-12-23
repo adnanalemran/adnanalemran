@@ -193,7 +193,7 @@ Desktop API testing tool with tabbed requests, bearer and API-key auth, multiple
 
 <p align="center">
 <a href="https://adnanalemran.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio: adnanalemran.vercel.app" height="48"></a>
-<a href="https://linkedin.com/in/adnanalemran"><img src="assets/btn-linkedin.svg" alt="LinkedIn: adnanalemran" height="48"></a>
+<a href="https://linkedin.com/in/adnan-al-emran"><img src="assets/btn-linkedin.svg" alt="LinkedIn: adnan-al-emran" height="48"></a>
 <a href="mailto:adnanalemranontor@gmail.com"><img src="assets/btn-email.svg" alt="Email: adnanalemranontor@gmail.com" height="48"></a>
 </p>
 
